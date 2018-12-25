@@ -20,7 +20,7 @@ The webservice will be running on 5002 port by default
 * $ curl -X POST -F image=@test.jpg http://localhost:5002/imageads/v1.0/images/predict
 
 **Result should be:**
-{
+> {
   "predictions": {
     "detection_box": "[0.37697646 0.25165397 0.9848136  0.899767  ]", 
     "detection_classes": "cups", 
