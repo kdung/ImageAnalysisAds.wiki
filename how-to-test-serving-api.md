@@ -1,23 +1,24 @@
 1. Follow instruction here to setup object_detection lib: https://github.com/tensorflow/models/blob/master/research/object_detection/g3doc/installation.md
 
 2. Setup Redis
-$ wget http://download.redis.io/redis-stable.tar.gz
-$ tar xvzf redis-stable.tar.gz
-$ cd redis-stable
-$ make
-$ sudo make install
+* $ wget http://download.redis.io/redis-stable.tar.gz
+* $ tar xvzf redis-stable.tar.gz
+* $ cd redis-stable
+* $ make
+* $ sudo make install
 
 3. Start Redis
-$ redis-server
+* $ redis-server
 
 4. Start server:
-$ cd ImageAnalysisAds.WebAPI
-$ python3 server.py
+* $ cd ImageAnalysisAds.WebAPI
+* $ python3 server.py
 The webservice will be running on 5002 port by default
 
 5. Test with curl:
-$ cd ImageAnalysisAds.WebAPI
-$ curl -X POST -F image=@test.jpg http://localhost:5002/imageads/v1.0/images/predict
+* $ cd ImageAnalysisAds.WebAPI
+* $ curl -X POST -F image=@test.jpg http://localhost:5002/imageads/v1.0/images/predict
+
 **Result should be:**
 {
   "predictions": {
