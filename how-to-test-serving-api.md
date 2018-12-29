@@ -33,3 +33,12 @@ image id: cec61d87-f916-46f6-b2d8-c93125d64df6
 output: b'{"detection_classes": "cups", "detection_scores": "0.6152561", "detection_box": "[0.18463501 0.1380111  0.95551455 0.76022416]"}'
 127.0.0.1 - - [25/Dec/2018 14:40:15] "POST /predict HTTP/1.1" 200 -
 
+6. Start server 2 for overlaying:
+* $ cd ImageAnalysisAds.WebAPI
+* $ python3 server2.py
+The webservice will be running on 5003 port by default
+
+7. Test with curl for overlaying:
+* $ cd ImageAnalysisAds.WebAPI
+* $ curl -i -H "Content-Type: application/json" -X POST -d '{"image":"cup.jpg", "label": "cup-label.jpg","result":"result.jpg"}' http://localhost:5003/imageads/v1.0/images/overlay
+
