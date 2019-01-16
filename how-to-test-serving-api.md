@@ -45,4 +45,7 @@ The webservice will be running on 5003 port by default
 For Windows, it needs to escape the double quote:
 * curl -i -H "Content-Type: application/json" -X POST -d "{\\"image\\":\\"cup.jpg\\", \\"label\\": \\"cup-label.jpg\\",\\"result\\":\\"result.jpg\\"}" http://localhost:5002/imageads/v1.0/images/overlay
 
+From 'resource' folder to get labels
+* curl -i -H "Content-Type: application/json" -X POST -d "{\\"image\\":\\"cup.jpg\\", \\"label\\": \\"..\\resouces\\cup-label.jpg\\",\\"result\\":\\"..\\resouces\\result.jpg\\"}" http://localhost:5002/imageads/v1.0/images/overlay
+
 
